@@ -1,5 +1,12 @@
 [
   {
+    "title": "UI 設計術語速查：85 個英文術語與中文說明",
+    "rel": "notes/ai/ui-design-glossary.md",
+    "slug": "ai/ui-design-glossary",
+    "url": "note.html?slug=ai/ui-design-glossary",
+    "excerpt": "供介面設計、前端溝通與 AI 提示詞使用的術語表。術語保留英文原文，說明使用正體中文。 共 8 類、85 個術語，涵蓋視覺風格、光影材質、動畫、滑鼠互動、捲動、文字、版面與使用者體驗。描述需求時，可搭配「作用對象、觸發條件、變化方式」，例如「卡片使用 Hover Lift，游標移入時微幅上浮並加深陰影」。 整理日期：2026-12-09。 來源：使用者提供的同一篇社群貼文英文原…"
+  },
+  {
     "title": "RAG 與記憶搜尋的 Embedding 服務復原",
     "rel": "notes/ai/rag-embedding-service-recovery.md",
     "slug": "ai/rag-embedding-service-recovery",
