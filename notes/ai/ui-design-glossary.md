@@ -10,6 +10,20 @@
 
 共 8 類、85 個術語，涵蓋視覺風格、光影材質、動畫、滑鼠互動、捲動、文字、版面與使用者體驗。描述需求時，可搭配「作用對象、觸發條件、變化方式」，例如「卡片使用 Hover Lift，游標移入時微幅上浮並加深陰影」。
 
+## 互動 Demo
+
+[開啟 85 個術語互動實驗室](notes/ai/ui-design-glossary-demo.html)
+
+- 8 個分類畫面，整合為 15 個可操作的共用場景；每個術語都有對應場景與中文解說。
+- 搜尋英文術語或中文說明，即可跳到對應分類；點側欄術語會定位並標示展示區。
+- 視覺卡片可切換有／無效果對照；動畫可重播；捲動故事在獨立視窗內操作。
+- 手機提供觸控放大鏡、卡片互動、滑動操作與排序按鈕；桌機另支援游標效果與拖曳排序。
+- 「減少動態」遵循裝置偏好，亦可手動開關；Glitch Effect 預設關閉。
+- UX 場景的儲存、延遲、錯誤與資料操作均為頁面內模擬，不會連接帳號或寫入後端。
+- Liquid Glass 是網頁近似，非作業系統原生材質；Backdrop SVG 折射支援度依瀏覽器而異。
+- Infinite Scroll 教學場景最多 24 筆，會明確顯示結尾；Coyote Time 可調整寬限以便觀察。
+- Variable Font Animation 隨頁附帶 Inter v4.1 可變字體，依 [SIL Open Font License 1.1](notes/ai/ui-design-glossary-demo-inter-license.txt) 使用；字體來源為 [Inter](https://github.com/rsms/inter/tree/v4.1)。
+
 ## 來源與範圍
 
 - 整理日期：2026-12-09。
